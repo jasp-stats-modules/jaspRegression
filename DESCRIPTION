@@ -1,7 +1,7 @@
 Package: jaspRegression
 Type: Package
 Title: Regression Module for JASP
-Version: 0.96.5
+Version: 0.96.5.1
 Date: 2022-10-05
 Author: JASP Team
 Website: jasp-stats.org
@@ -38,7 +38,6 @@ Remotes:
   jasp-stats/jaspBase,
   jasp-stats/jaspDescriptives,
   jasp-stats/jaspGraphs,
-  jasp-stats/jaspTTests,
-  vandenman/jaspTools
+  jasp-stats/jaspTTests
 LinkingTo:
   Rcpp
